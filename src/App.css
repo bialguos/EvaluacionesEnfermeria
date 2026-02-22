@@ -1,0 +1,523 @@
+#root {
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: left;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  min-height: 100vh;
+}
+
+.app-container {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #333;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Patient Header Styles */
+.patient-header {
+  background-color: white;
+  padding: 16px 20px;
+  border-bottom: 2px solid #3498db;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-icon {
+  width: 28px;
+  height: 28px;
+  color: #3498db;
+}
+
+.header-title {
+  font-size: 1.2em;
+  color: #2c3e50;
+  margin: 0;
+  font-weight: 600;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+.patient-name {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0 0 4px 0;
+}
+
+.patient-info {
+  font-size: 0.9em;
+  color: #5a6c7d;
+  margin: 2px 0;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header-button {
+  position: relative;
+  padding: 6px 16px;
+  font-size: 0.85em;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 110px;
+  text-align: center;
+}
+
+.allergies-button {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.allergies-button:hover {
+  background-color: #c0392b;
+}
+
+.alerts-button {
+  background-color: #f39c12;
+  color: white;
+}
+
+.alerts-button:hover {
+  background-color: #d68910;
+}
+
+.history-button {
+  background-color: #3498db;
+  color: white;
+}
+
+.history-button:hover {
+  background-color: #2980b9;
+}
+
+.button-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  background-color: #2c3e50;
+  color: white;
+  font-size: 0.75em;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.tooltip-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tooltip-list li {
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tooltip-list li:last-child {
+  border-bottom: none;
+}
+
+header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #2c3e50;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.5em;
+  color: #3498db;
+}
+
+.new-record-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.new-record-button:hover {
+  background-color: #2980b9;
+}
+
+/* Estilos para la lista de evaluaciones */
+.evaluations-list {
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  overflow-x: auto;
+}
+
+.evaluations-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.evaluations-list th, .evaluations-list td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.evaluations-list th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+}
+
+.evaluations-list tr:hover {
+  background-color: #f8f9fa;
+}
+
+.edit-button, .delete-button, .details-button {
+  background-color: #3498db;
+  border: 1px solid #3498db;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: all 0.2s;
+  color: white;
+}
+
+.edit-button:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+
+/* Botón para abrir escalas */
+.scale-button {
+  background-color: #9b59b6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-left: 10px;
+}
+
+.scale-button:hover {
+  background-color: #8e44ad;
+}
+
+/* Estilos para el formulario */
+.evaluation-form {
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.form-header h2 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.form-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.form-section h3 {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+  font-size: 1.1em;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group.inline {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #555;
+  font-size: 0.9em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1em;
+  background-color: white;
+  color: #333;
+}
+
+.form-group textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkbox-item input {
+  margin: 0;
+}
+
+.checkbox-item label {
+  cursor: pointer;
+  font-size: 0.95em;
+}
+
+.no-alteration-badge {
+  background-color: #27ae60;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.cancel-button, .save-button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.cancel-button {
+  background-color: #f8f9fa;
+  color: #7f8c8d;
+  border: 1px solid #ddd;
+}
+
+.cancel-button:hover {
+  background-color: #eee;
+}
+
+.save-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+}
+
+.save-button:hover {
+  background-color: #2980b9;
+}
+
+/* Modal de selección */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 8px;
+  padding: 25px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h2 {
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.evaluation-type-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.evaluation-type-item {
+  padding: 15px;
+  border: 2px solid #e1e1e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.evaluation-type-item:hover {
+  border-color: #3498db;
+  background-color: #e8f4fc;
+}
+
+.evaluation-type-item h4 {
+  margin: 0 0 5px 0;
+  color: #2c3e50;
+}
+
+.evaluation-type-item p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.modal-close {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background-color: #c0392b;
+}
+
+/* Lista vacía */
+.no-records {
+  background-color: white;
+  border-radius: 8px;
+  padding: 40px 20px;
+  text-align: center;
+  color: #5a6c7d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-records p {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .checkbox-group {
+    flex-direction: column;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
